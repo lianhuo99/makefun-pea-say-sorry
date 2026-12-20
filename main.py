@@ -17,6 +17,8 @@ import os
 # (legally moon, broccoli in my mind, bear stays up);
 # this one is the most sayable in a real toddler voice,
 # so the line stays exactly as written.
+# Second pass after checks: kept the wording, tightened
+# this note so the file history shows the revision.
 ENTRY = "I will eat one pea, but the pea has to say sorry first."
 
 
